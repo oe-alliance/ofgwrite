@@ -395,7 +395,7 @@ void printUsage()
 	my_printf("   -f --force             force kill e2\n");
 	my_printf("   -q --quiet             show less output\n");
 	my_printf("   -h --help              show help\n");
-	my_printf("   --lang=xx              language of the window, e.g. de, else the one of Enigma2\n");
+	my_printf("   --lang=xx              language of the window (de, pl, ar, fi), else the one of Enigma2\n");
 	my_printf("   --dim                  darken the screen around the window while e2 or another program runs\n");
 	my_printf("   --features             list supported extensions without probing devices\n");
 	my_printf("   --backup-dream-kernel-a DIR  export shared DM820/DM7080 kernel A into a new directory (read-only)\n");

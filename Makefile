@@ -114,7 +114,7 @@ $(OUT): $(OBJ) $(OBJ_BUSYBOX) $(OBJ_LVGL) $(OUT_LIB)
 
 dream_kernel.o: dream_kernel.h dream_bootblob.h dream_lcd.h
 dream_lcd.o: dream_lcd.h
-fb.o i18n.o i18n_strings.o ofgwrite.o ubiformat.o: i18n.h
+fb.o i18n.o i18n_strings.o ofgwrite.o ubiformat.o: i18n.h i18n_languages.h
 
 # A preview of the window without flashing, see tools/fbdemo.c.
 fbdemo: tools/fbdemo.o fb.o i18n.o i18n_strings.o $(OBJ_LVGL)

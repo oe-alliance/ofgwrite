@@ -8,7 +8,7 @@ Options:
 -k --kernel flash kernel (default)  
 -r --rootfs flash root (default)  
 -n --nowrite show only found image and mtd partitions (no write)  
---lang=xx language of the window, else the one of Enigma2 (de, pl, ar, English without them)  
+--lang=xx language of the window, else the one of Enigma2 (de, pl, ar, fi, English without them)  
 --dim darken the screen around the window while Enigma2 or another program runs  
 -h --help show help  
 

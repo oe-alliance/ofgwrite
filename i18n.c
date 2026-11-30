@@ -55,7 +55,7 @@ void i18n_init(const char *language)
 	else
 		enigma2_language(locale, sizeof(locale));
 	chosen = -1;
-	for (int i = 0; i < 3; ++i)
+	for (int i = 0; i < I18N_LANGUAGES; ++i)
 		if (!strncmp(locale, i18n_languages[i], 2))
 			chosen = i;
 }

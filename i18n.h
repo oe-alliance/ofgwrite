@@ -4,13 +4,15 @@
 /* Marks a text of the window for tools/mkstrings.py, translated where it is shown. */
 #define N_(text) text
 
+#include "i18n_languages.h"
+
 struct translation
 {
 	const char *text;
-	const char *translated[3];  /* In the order of i18n_languages. */
+	const char *translated[I18N_LANGUAGES];  /* In the order of i18n_languages. */
 };
 
-extern const char *const i18n_languages[3];
+extern const char *const i18n_languages[I18N_LANGUAGES];
 extern const struct translation translations[];
 extern const int translation_count;
 
